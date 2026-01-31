@@ -1,0 +1,24 @@
+# Environment variables
+.env
+
+# User configuration (use config.example.json as template)
+config.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# pytest
+.pytest_cache/
+
+# Skills (keep folder, ignore contents)
+skills/*
+!skills/.gitkeep
+
+# Backups created by sync.py
+*.bak
+
+# macOS
+.DS_Store

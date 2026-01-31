@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "mcp_servers": {
+    "example-http-server": {
+      "type": "http",
+      "url": "https://example.com/mcp",
+      "headers": {
+        "API_KEY": "${MY_API_KEY}"
+      },
+      "targets": [
+        "cursor",
+        "codex",
+        "claude",
+        "gemini",
+        "windsurf"
+      ]
+    },
+    "example-stdio-server": {
+      "type": "stdio",
+      "command": "npx my-mcp-server",
+      "args": [],
+      "env": {
+        "TOKEN": "${MY_TOKEN}"
+      },
+      "targets": [
+        "cursor",
+        "codex",
+        "claude",
+        "gemini",
+        "windsurf"
+      ]
+    }
+  }
+}
